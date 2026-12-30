@@ -8,7 +8,7 @@ def send_email(subject, body, to_email, to_email2, to_email3):
     msg['To'] = to_email
     msg['Cc'] = to_email2, to_email3
 
-    user = "scrambelbob@gmail.com"
+    user = "ENTERYOUREMAILBOTHERE"
     msg['From'] = user
     password = "pqvkwrpjbrpxkuaf"
 
@@ -19,4 +19,4 @@ def send_email(subject, body, to_email, to_email2, to_email3):
     server.quit()
 
 if __name__ == "__main__":
-    send_email("Test Email","This is a test email sent from Python.", "arvindbijulal@gmail.com", "sarafshaheed78@gmail.com", "laiyipeng03@gmail.com")
+    send_email("Test Email","This is a test email sent from Python.", "ENTERYOUREMAILHERE1@GMAIL.COM", "ENTERYOUREMAILHERE2@gmail.com", "ENTERYOUREMAILHERE3@gmail.com")
